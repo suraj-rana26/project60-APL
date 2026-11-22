@@ -9,6 +9,7 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/suraj-rana26/project60-APL/tree/master/0014-longest-common-prefix) |
+| [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/suraj-rana26/project60-APL/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## String
 |  |
@@ -26,6 +27,7 @@ Author - Suraj Kumar Rana
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/suraj-rana26/project60-APL/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/suraj-rana26/project60-APL/tree/master/0509-fibonacci-number) |
 ## Simulation
@@ -35,6 +37,7 @@ Author - Suraj Kumar Rana
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/suraj-rana26/project60-APL/tree/master/0258-add-digits) |
 ## Dynamic Programming
 |  |
@@ -48,4 +51,20 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/suraj-rana26/project60-APL/tree/master/0509-fibonacci-number) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
