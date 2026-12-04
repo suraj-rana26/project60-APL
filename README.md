@@ -15,6 +15,7 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/suraj-rana26/project60-APL/tree/master/0014-longest-common-prefix) |
+| [0205-isomorphic-strings](https://github.com/suraj-rana26/project60-APL/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/suraj-rana26/project60-APL/tree/master/0344-reverse-string) |
 ## Trie
 |  |
@@ -67,4 +68,8 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
+## Hash Table
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/suraj-rana26/project60-APL/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
