@@ -30,6 +30,7 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/suraj-rana26/project60-APL/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/suraj-rana26/project60-APL/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/suraj-rana26/project60-APL/tree/master/0509-fibonacci-number) |
 ## Simulation
@@ -48,6 +49,7 @@ Author - Suraj Kumar Rana
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/suraj-rana26/project60-APL/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/suraj-rana26/project60-APL/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -77,4 +79,8 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/suraj-rana26/project60-APL/tree/master/0796-rotate-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/suraj-rana26/project60-APL/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
