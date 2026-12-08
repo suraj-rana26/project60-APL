@@ -11,6 +11,7 @@ Author - Suraj Kumar Rana
 | [0014-longest-common-prefix](https://github.com/suraj-rana26/project60-APL/tree/master/0014-longest-common-prefix) |
 | [0189-rotate-array](https://github.com/suraj-rana26/project60-APL/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/suraj-rana26/project60-APL/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/suraj-rana26/project60-APL/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -38,6 +39,7 @@ Author - Suraj Kumar Rana
 | [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/suraj-rana26/project60-APL/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/suraj-rana26/project60-APL/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/suraj-rana26/project60-APL/tree/master/0509-fibonacci-number) |
 ## Simulation
 |  |
@@ -81,6 +83,7 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/suraj-rana26/project60-APL/tree/master/0205-isomorphic-strings) |
+| [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
 ## String Matching
 |  |
 | ------- |
@@ -89,4 +92,13 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/suraj-rana26/project60-APL/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
