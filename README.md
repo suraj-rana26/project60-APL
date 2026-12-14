@@ -17,6 +17,7 @@ Author - Suraj Kumar Rana
 | [0283-move-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/suraj-rana26/project60-APL/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/suraj-rana26/project60-APL/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/suraj-rana26/project60-APL/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
 | ------- |
@@ -35,6 +36,7 @@ Author - Suraj Kumar Rana
 | [0189-rotate-array](https://github.com/suraj-rana26/project60-APL/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/suraj-rana26/project60-APL/tree/master/0344-reverse-string) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/suraj-rana26/project60-APL/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
 | ------- |
@@ -48,6 +50,7 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/suraj-rana26/project60-APL/tree/master/0258-add-digits) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/suraj-rana26/project60-APL/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
 |  |
 | ------- |
