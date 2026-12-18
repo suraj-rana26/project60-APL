@@ -10,6 +10,7 @@ Author - Suraj Kumar Rana
 | ------- |
 | [0014-longest-common-prefix](https://github.com/suraj-rana26/project60-APL/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suraj-rana26/project60-APL/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0118-pascals-triangle](https://github.com/suraj-rana26/project60-APL/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/suraj-rana26/project60-APL/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
@@ -59,6 +60,7 @@ Author - Suraj Kumar Rana
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/suraj-rana26/project60-APL/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/suraj-rana26/project60-APL/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
