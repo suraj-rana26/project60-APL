@@ -8,6 +8,7 @@ Author - Suraj Kumar Rana
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/suraj-rana26/project60-APL/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/suraj-rana26/project60-APL/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suraj-rana26/project60-APL/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/suraj-rana26/project60-APL/tree/master/0048-rotate-image) |
@@ -95,6 +96,7 @@ Author - Suraj Kumar Rana
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/suraj-rana26/project60-APL/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/suraj-rana26/project60-APL/tree/master/0205-isomorphic-strings) |
