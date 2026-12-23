@@ -10,6 +10,7 @@ Author - Suraj Kumar Rana
 | ------- |
 | [0001-two-sum](https://github.com/suraj-rana26/project60-APL/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/suraj-rana26/project60-APL/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/suraj-rana26/project60-APL/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suraj-rana26/project60-APL/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/suraj-rana26/project60-APL/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0073-set-matrix-zeroes) |
@@ -37,6 +38,7 @@ Author - Suraj Kumar Rana
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/suraj-rana26/project60-APL/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suraj-rana26/project60-APL/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/suraj-rana26/project60-APL/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0283-move-zeroes) |
@@ -117,6 +119,7 @@ Author - Suraj Kumar Rana
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/suraj-rana26/project60-APL/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
 ## Divide and Conquer
