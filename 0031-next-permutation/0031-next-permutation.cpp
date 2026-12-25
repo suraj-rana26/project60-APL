@@ -1,7 +1,8 @@
 class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
-      // Next Permutation  using brute force
+      // Next Permutation  optimal solution 
+      // my approach ;
       int n = nums.size() ; 
       int bp = -1 ; 
       for(int i = n - 2 ; i >= 0 ; i--){
