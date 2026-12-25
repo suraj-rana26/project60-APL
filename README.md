@@ -13,6 +13,7 @@ Author - Suraj Kumar Rana
 | [0015-3sum](https://github.com/suraj-rana26/project60-APL/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suraj-rana26/project60-APL/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/suraj-rana26/project60-APL/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/suraj-rana26/project60-APL/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/suraj-rana26/project60-APL/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/suraj-rana26/project60-APL/tree/master/0118-pascals-triangle) |
@@ -69,6 +70,7 @@ Author - Suraj Kumar Rana
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/suraj-rana26/project60-APL/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/suraj-rana26/project60-APL/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/suraj-rana26/project60-APL/tree/master/0119-pascals-triangle-ii) |
 | [0509-fibonacci-number](https://github.com/suraj-rana26/project60-APL/tree/master/0509-fibonacci-number) |
@@ -128,6 +130,7 @@ Author - Suraj Kumar Rana
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/suraj-rana26/project60-APL/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
 ## Counting
 |  |
