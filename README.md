@@ -12,6 +12,7 @@ Author - Suraj Kumar Rana
 | [0014-longest-common-prefix](https://github.com/suraj-rana26/project60-APL/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/suraj-rana26/project60-APL/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suraj-rana26/project60-APL/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/suraj-rana26/project60-APL/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/suraj-rana26/project60-APL/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/suraj-rana26/project60-APL/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0073-set-matrix-zeroes) |
@@ -42,6 +43,7 @@ Author - Suraj Kumar Rana
 | ------- |
 | [0015-3sum](https://github.com/suraj-rana26/project60-APL/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suraj-rana26/project60-APL/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/suraj-rana26/project60-APL/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/suraj-rana26/project60-APL/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/suraj-rana26/project60-APL/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0283-move-zeroes) |
