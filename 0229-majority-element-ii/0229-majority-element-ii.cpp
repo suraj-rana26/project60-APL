@@ -1,19 +1,32 @@
 class Solution {
 public:
     vector<int> majorityElement(vector<int>& nums) {
-       map<int ,int> ans ; 
-       vector<int> result ; 
-       int n = nums.size() ; 
-       for(int i = 0 ; i < n ; i++){
-          ans[nums[i]]++ ;
-       }
-          // for iteration and check for the element 
-          for(auto it : ans ){
-            if(it.second > n / 3 ){
-                result.push_back(it.first) ; 
+        sort(nums.begin(), nums.end());
+
+        vector<int> ans;
+        int n = nums.size();
+
+        int i = 0;
+
+        while(i < n) {
+
+            int count = 1;
+
+            // Count occurrences of current element
+            while(i + 1 < n && nums[i] == nums[i+1]) {
+                count++;
+                i++;
             }
-          }
-       
-       return result ; 
+
+            // Check majority condition
+            if(count > n / 3) {
+                ans.push_back(nums[i]);
+            }
+
+            // Move to next different element
+            i++;
+        }
+
+        return ans;
     }
 };
