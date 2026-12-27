@@ -12,18 +12,15 @@ public:
 
             int count = 1;
 
-            // Count occurrences of current element
             while(i + 1 < n && nums[i] == nums[i+1]) {
                 count++;
                 i++;
             }
 
-            // Check majority condition
             if(count > n / 3) {
                 ans.push_back(nums[i]);
             }
 
-            // Move to next different element
             i++;
         }
 
