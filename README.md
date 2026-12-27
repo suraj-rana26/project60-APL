@@ -22,6 +22,7 @@ Author - Suraj Kumar Rana
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/suraj-rana26/project60-APL/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/suraj-rana26/project60-APL/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/suraj-rana26/project60-APL/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/suraj-rana26/project60-APL/tree/master/0485-max-consecutive-ones) |
@@ -108,6 +109,7 @@ Author - Suraj Kumar Rana
 | [0073-set-matrix-zeroes](https://github.com/suraj-rana26/project60-APL/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/suraj-rana26/project60-APL/tree/master/0205-isomorphic-strings) |
+| [0229-majority-element-ii](https://github.com/suraj-rana26/project60-APL/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
 ## String Matching
 |  |
@@ -128,6 +130,7 @@ Author - Suraj Kumar Rana
 | [0015-3sum](https://github.com/suraj-rana26/project60-APL/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/suraj-rana26/project60-APL/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/suraj-rana26/project60-APL/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/suraj-rana26/project60-APL/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
@@ -138,10 +141,12 @@ Author - Suraj Kumar Rana
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/suraj-rana26/project60-APL/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/suraj-rana26/project60-APL/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/suraj-rana26/project60-APL/tree/master/0229-majority-element-ii) |
 ## Matrix
 |  |
 | ------- |
